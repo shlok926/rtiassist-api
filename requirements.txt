@@ -14,7 +14,7 @@ pdfplumber
 python-multipart
 sqlalchemy
 python-jose
-bcrypt>=4.0.1,<6
+bcrypt>=5.1.0,<6
 alembic
 psycopg2-binary
 pytesseract
