@@ -26,7 +26,7 @@
   },
   "homepage": "https://github.com/shlok926/rtiassist-api#readme",
   "devDependencies": {
-    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-react": "^6.4.0",
     "autoprefixer": "^10.7.1",
     "jsdom": "^31.3.0",
     "postcss": "^8.5.35",
